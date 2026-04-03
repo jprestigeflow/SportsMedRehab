@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Book | Sports Medicine Rehabilitation Toronto</title>
+  <meta name="description" content="Book an appointment at Sports Medicine Rehabilitation. 1539 Bloor St. West, Toronto. Call (416) 539-0302. Open Monday to Friday 10am–6pm.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%231557FF'/><text y='22' x='4' font-size='13' fill='white' font-family='sans-serif' font-weight='900'>SM</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="loader"><div class="loader-logo">SM<span>R</span></div><div class="loader-bar"><div class="loader-bar-fill"></div></div></div>
+<div id="scroll-progress"></div>
+
+<header id="header">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><span class="logo-main">SM Rehab</span><span class="logo-sub">Sports Medicine · Toronto</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="tel:+14165390302" class="nav-phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.97 9.93 19.79 19.79 0 01.9 1.26 2 2 0 012.88 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>(416) 539-0302</a>
+      <a href="contact.html" class="btn btn-blue">Book Now</a>
+      <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════ PAGE HERO ══════════════ -->
+<section class="page-hero">
+  <div class="page-hero-bg">
+    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1400&q=80&auto=format&fit=crop" alt="Booking appointment" loading="eager">
+  </div>
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="label label-white">Get In Touch</div>
+      <h1>Book Your <span>Appointment</span></h1>
+      <p>Fill out the form and our team will contact you within one business day to confirm. Prefer to call? We're at (416) 539-0302.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT MAIN ══════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- FORM -->
+      <div class="reveal">
+        <div class="contact-form-box">
+          <h3>Request an Appointment</h3>
+          <p>Complete the form below and we'll call or email you to confirm your time.</p>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="fg"><label for="fname">First Name</label><input type="text" id="fname" name="fname" placeholder="Jane" required></div>
+              <div class="fg"><label for="lname">Last Name</label><input type="text" id="lname" name="lname" placeholder="Smith" required></div>
+            </div>
+            <div class="form-row">
+              <div class="fg"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" placeholder="(416) 555-0100" required></div>
+              <div class="fg"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="jane@email.com"></div>
+            </div>
+            <div class="fg">
+              <label for="service">Service Requested</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service…</option>
+                <option>Physiotherapy</option>
+                <option>Chiropractic Therapy</option>
+                <option>Registered Massage Therapy</option>
+                <option>Psychotherapy</option>
+                <option>Acupuncture</option>
+                <option>Chiropody</option>
+                <option>Medical Supplies / Orthotics</option>
+                <option>Not sure — I need a consultation</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="referral">Coverage / Claim Type</label>
+              <select id="referral" name="referral">
+                <option value="" disabled selected>How are you funding treatment?</option>
+                <option>Private Pay</option>
+                <option>Extended Health Benefits</option>
+                <option>Motor Vehicle Accident (MVA)</option>
+                <option>WSIB Workplace Injury</option>
+                <option>Not sure</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="message">Tell Us More (Optional)</label>
+              <textarea id="message" name="message" placeholder="Briefly describe your condition, injury, or any questions…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-blue form-submit btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Send Appointment Request
+            </button>
+            <p class="form-note">We'll confirm within one business day.</p>
+          </form>
+          <div class="form-success" id="form-success">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="48" height="48"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <h3>Request Received!</h3>
+            <p>Our team will call or email you within one business day to confirm your time.</p>
+            <p style="margin-top:0.5rem;font-size:0.85rem;color:var(--text-muted);">Need help now? Call <a href="tel:+14165390302" style="color:var(--blue)">(416) 539-0302</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="contact-info reveal d2">
+        <div class="contact-info-card" onclick="window.open('https://maps.google.com/?q=1539+Bloor+St+West+Toronto','_blank')">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div>
+            <div class="ci-label">Address</div>
+            <div class="ci-val">1539 Bloor St. West<br>Toronto, Ontario M6P 1A5<br><span style="color:var(--blue);font-size:0.78rem;font-weight:600;">Click for directions →</span></div>
+          </div>
+        </div>
+        <div class="contact-info-card" onclick="window.location='tel:+14165390302'">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.97 9.93 19.79 19.79 0 01.9 1.26 2 2 0 012.88 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div>
+            <div class="ci-label">Phone</div>
+            <div class="ci-val"><a href="tel:+14165390302">(416) 539-0302</a></div>
+          </div>
+        </div>
+        <div class="contact-info-card" onclick="window.location='mailto:inquiries@sportsmedicinerehabilitation.com'">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div>
+            <div class="ci-label">Email</div>
+            <div class="ci-val"><a href="mailto:inquiries@sportsmedicinerehabilitation.com">inquiries@sportsmedicinerehabilitation.com</a></div>
+          </div>
+        </div>
+        <div class="contact-info-card" style="cursor:default;flex-direction:column;align-items:flex-start;">
+          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;width:100%;">
+            <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div>
+              <div class="ci-label">Hours</div>
+              <span class="hours-open" id="hours-status">Open Today · 10am–6pm</span>
+            </div>
+          </div>
+          <table class="hours-table" id="hours-table" style="width:100%;">
+            <tbody>
+              <tr data-day="1"><td>Monday</td><td>10:00 AM – 6:00 PM</td></tr>
+              <tr data-day="2"><td>Tuesday</td><td>10:00 AM – 6:00 PM</td></tr>
+              <tr data-day="3"><td>Wednesday</td><td>10:00 AM – 6:00 PM</td></tr>
+              <tr data-day="4"><td>Thursday</td><td>10:00 AM – 6:00 PM</td></tr>
+              <tr data-day="5"><td>Friday</td><td>10:00 AM – 6:00 PM</td></tr>
+              <tr data-day="6"><td>Saturday</td><td style="color:var(--text-muted)">Closed</td></tr>
+              <tr data-day="0"><td>Sunday</td><td style="color:var(--text-muted)">Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="contact-info-card" style="cursor:default;">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+          <div>
+            <div class="ci-label">Languages</div>
+            <div class="ci-val" style="font-size:0.85rem;font-weight:400;color:var(--text-3);">English · Polish · Farsi<br>Mandarin · Hindi · Gujarati · Cantonese</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ MAP ══════════════ -->
+<div class="container" style="padding-bottom:100px;">
+  <div class="map-wrap reveal">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2886.0!2d-79.453!3d43.6535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b350b!2s1539+Bloor+St+W%2C+Toronto%2C+ON+M6P+1A5!5e0!3m2!1sen!2sca!4v1700000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Sports Medicine Rehabilitation location"></iframe>
+  </div>
+</div>
+
+<!-- ══════════════ FAQ ══════════════ -->
+<section class="section section-alt" id="faq">
+  <div class="container">
+    <div style="margin-bottom:3rem;">
+      <div class="label reveal">Common Questions</div>
+      <h2 class="reveal d1">FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Do I need a doctor's referral?<div class="faq-q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+        <div class="faq-a"><div class="faq-a-inner">No referral is required for physiotherapy, chiropractic, massage therapy, or acupuncture. You can call directly or submit the booking form above. WSIB and MVA patients may have specific requirements — our team will guide you through the process.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Do you offer direct billing?<div class="faq-q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes. We offer direct billing to most major extended health benefit providers. Physiotherapy, chiropractic, massage therapy, and acupuncture are commonly covered by group benefits plans. Confirm your specific coverage with your insurer before your appointment.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">I was in a car accident. What do I do?<div class="faq-q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+        <div class="faq-a"><div class="faq-a-inner">Call us as soon as possible — early treatment leads to better outcomes. You'll need your auto insurance policy number and a doctor's note (an ER report works). We handle all HCAI submissions and billing directly with your insurer so treatment starts without delay.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Are you a WSIB provider?<div class="faq-q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes — we are an approved WSIB provider. Bring your WSIB claim number and we will handle all documentation, progress reports, and billing on your behalf.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What should I bring to my first appointment?<div class="faq-q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+        <div class="faq-a"><div class="faq-a-inner">Bring valid government-issued photo ID, your extended health benefit card (if applicable), your insurance policy number (MVA claims), your WSIB claim number (workplace injuries), and any relevant medical records or imaging. Wear comfortable clothing that allows access to the area being treated.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How long is a typical appointment?<div class="faq-q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+        <div class="faq-a"><div class="faq-a-inner">Initial assessments are typically 45–60 minutes. Follow-up sessions are usually 30–45 minutes. Massage therapy sessions range from 30–90 minutes depending on your booking.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Do you serve patients in languages other than English?<div class="faq-q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes — our team collectively speaks 7 languages: English, Polish, Farsi, Mandarin, Hindi, Gujarati, and Cantonese. Let us know your preferred language when booking and we will match you with an appropriate clinician.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What is your cancellation policy?<div class="faq-q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+        <div class="faq-a"><div class="faq-a-inner">We ask for at least 24 hours notice for cancellations or rescheduling. This allows us to offer the slot to another patient. Repeated late cancellations may be subject to a fee. We understand emergencies happen — please call us as soon as you know.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="footer-logo">SM Rehab</div><p>Toronto's trusted multidisciplinary rehabilitation centre. Sports quality care — for everyone.</p></div>
+      <div class="footer-links"><h5>Services</h5><ul><li><a href="services.html#physiotherapy">Physiotherapy</a></li><li><a href="services.html#chiropractic">Chiropractic</a></li><li><a href="services.html#massage">Massage Therapy</a></li><li><a href="services.html#psychotherapy">Psychotherapy</a></li><li><a href="services.html#acupuncture">Acupuncture</a></li><li><a href="services.html#chiropody">Chiropody</a></li></ul></div>
+      <div class="footer-links"><h5>Clinic</h5><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Book Appointment</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div class="footer-contact"><h5>Contact</h5><p>1539 Bloor St. West<br>Toronto, Ontario M6P 1A5</p><a href="tel:+14165390302">(416) 539-0302</a><a href="mailto:inquiries@sportsmedicinerehabilitation.com">inquiries@sportsmedicinerehabilitation.com</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2025 Sports Medicine Rehabilitation.</span><span>MVA · WSIB · Direct Billing</span></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
